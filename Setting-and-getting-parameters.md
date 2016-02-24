@@ -1,8 +1,7 @@
 t_mep_parameters class has the following public members:
 
     t_mep_parameters(void);`
-
-`void init (void);`
+    void init (void);
 
 `int to_xml(pugi::xml_node parent);`
 
