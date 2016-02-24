@@ -1,6 +1,6 @@
 t_mep_parameters class has the following public members:
 
-`t_mep_parameters(void);`
+    t_mep_parameters(void);`
 
 `void init (void);`
 
