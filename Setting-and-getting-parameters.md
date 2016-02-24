@@ -1,20 +1,23 @@
 t_mep_parameters class has the following public members:
 
-_t_mep_parameters_(**void**);
+`t_mep_parameters(void);`
 
-**void** init (void);
+`void init (void);`
 
 `int to_xml(pugi::xml_node parent);`
 
 `int from_xml(pugi::xml_node parent);`
 
 `// returns the mutation probability`
+
 `double get_mutation_probability(void);`
 
 `// returns crossover probability`
+
 `double get_crossover_probability(void);`
 
 `// returns the length of a chromosome (the number of genes)`
+
 `long get_code_length(void);`
 
 `// returns the number of individuals in a (sub)population`
