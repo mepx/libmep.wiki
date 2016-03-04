@@ -1,3 +1,30 @@
+    #define O_ADDITION -1
+    #define O_SUBTRACTION -2
+    #define O_MULTIPLICATION -3
+    #define O_DIVISION -4
+    #define O_POWER -5
+    #define O_SQRT -6
+    #define O_EXP -7
+    #define O_POW10 -8
+    #define O_LN -9
+    #define O_LOG10 -10
+    #define O_lOG2 -11
+    #define O_FLOOR -12
+    #define O_CEIL -13
+    #define O_ABS -14
+    #define O_INV -15
+    #define O_X2 -16
+    #define O_MIN -17
+    #define O_MAX -18
+    #define O_SIN -19
+    #define O_COS -20
+    #define O_TAN -21
+    #define O_ASIN -22
+    #define O_ACOS -23
+    #define O_ATAN -24
+    #define O_IFLZ -25
+    #define O_IFALBCD -26
+
     t_mep_operators(void);
 
     void init(void);
